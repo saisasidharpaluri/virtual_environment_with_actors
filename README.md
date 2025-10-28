@@ -48,6 +48,9 @@ Or, just double-click `index.html` to open it directly in Chrome/Edge/Firefox.
 - Left wall has a colored wainscot with chair rail and baseboard for visual interest.
 - Door removed from the scene per latest request.
 
+<img width="1902" height="1014" alt="image" src="https://github.com/user-attachments/assets/dd812c7b-073f-48f5-b992-4558a8f5f37c" />
+
+
 ### New in this version: Actors and props
 
 - Mother character near the stove, wearing a daily-use dress and apron. Rising steam particles over the pan.
